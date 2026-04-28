@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "806437149917",
+    "firebase_url": "https://sanctum-overseer-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "sanctum-overseer",
+    "storage_bucket": "sanctum-overseer.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:806437149917:android:0753916639ab40ba6f4f34",
+        "android_client_info": {
+          "package_name": "com.example.assessment3project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDADzmq9GkCuu6sjVeYmEu3Csm_uWL_Esg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
